@@ -1,0 +1,5 @@
+aws_region          = "us-east-1"
+rds_instance_class  = "db.t3.micro"
+rds_db_name         = "etlsource"
+rds_master_username = "etladmin"
+rds_master_password = "EtlAdminPassw0rd!"
